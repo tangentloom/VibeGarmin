@@ -1,0 +1,7 @@
+{
+  "monkeyC.javaPath": "C:\\path\\to\\jdk-17",
+  "monkeyC.developerKeyPath": "C:\\path\\to\\watch-app\\garmin\\keys\\developer_key.der",
+  "monkeyC.jungleFiles": "garmin/monkey.jungle",
+  "monkeyC.compilerWarnings": true,
+  "monkeyC.typeCheckLevel": "Default"
+}

@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Garmin: build release (fenix7x)",
+      "type": "shell",
+      "command": "python",
+      "args": ["scripts/build_garmin.py", "--release", "--warn", "--device", "fenix7x"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Garmin: compile matrix (all products)",
+      "type": "shell",
+      "command": "python",
+      "args": ["scripts/build_matrix.py", "--jobs", "1", "--release"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Garmin: export store .iq",
+      "type": "shell",
+      "command": "python",
+      "args": ["scripts/build_garmin.py", "--export", "--release"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Garmin: sync watch support (107 color watches)",
+      "type": "shell",
+      "command": "python",
+      "args": ["scripts/sync_watch_support.py", "--project", ".", "--min-api", "3.3"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<resources>
+    <strings>
+        <string id="AppName">Vibe Starter</string>
+        <string id="SettingsGreetingTitle">Greeting</string>
+        <string id="SettingsGreetingPrompt">Message shown on the starter screen</string>
+    </strings>
+</resources>

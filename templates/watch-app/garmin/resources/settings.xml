@@ -1,0 +1,7 @@
+<resources>
+    <settings>
+        <setting propertyKey="@Properties.greeting" title="@Strings.SettingsGreetingTitle" prompt="@Strings.SettingsGreetingPrompt">
+            <settingConfig type="alphaNumeric" />
+        </setting>
+    </settings>
+</resources>
