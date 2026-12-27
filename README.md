@@ -75,7 +75,7 @@ These numbers come from the reference implementation and the starter template on
 
 - **107 color watch products** at API 3.3+ (208×208 through 466×466, round and rectangular); excludes 1-bit monochrome Instinct/Descent and pre-2019 watches.
 - **Reference app:** 107/107 products compile, store `.iq` export `BUILD SUCCESSFUL` (174/174 expanded device builds, ~2.9 MB), 27 bridge tests, verified in simulator across 218–454 px and on a physical fēnix 7X.
-- **Starter template:** compiles for representative small, 128 KB, rectangular, and large profiles, with manifest/icon sync generating 107 products + 62 icon overrides.
+- **Starter template:** **107/107 products compile** in the full sequential build matrix (8–18 KB per build), with manifest/icon sync generating 107 products + 62 icon overrides.
 
 ## Requirements
 

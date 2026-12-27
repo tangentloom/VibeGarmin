@@ -49,7 +49,8 @@ git init -b main
 
 6. **Install on a watch:** copy the `.prg` into `GARMIN\Apps` over USB/MTP, unplug USB, launch **Vibe Starter**.
 
-## Notes
+- **Verified:** `scripts/build_matrix.py --jobs 1 --release` passed **107/107 products** (8–18 KB `.prg` per device); representative profiles tested include fenix 7X, fr245 (128 KB), fr255s (218 px), venusq2, fr965, and venux1 (rectangular).
+- **Notes:**
 
 - Built-in Garmin fonts are device-scaled; keep font constants small and scale positions as fractions of width/height.
 - Use `BehaviorDelegate` (`onSelect`, `onNextPage`, `onPreviousPage`, `onMenu`, `onBack`) instead of raw button codes for portability.
